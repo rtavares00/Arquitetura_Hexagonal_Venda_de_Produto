@@ -1,0 +1,15 @@
+{
+    "name": "rodrigotavaresferreira/lojavendeproduto",
+    "description": "SEM DESCRIÇÃO",
+    "autoload": {
+        "psr-4": {
+            "Rodrigotavaresferreira\\Lojavendeproduto\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "RODRIGO TAVARES FERREIRA"
+        }
+    ],
+    "require": {}
+}
