@@ -25,10 +25,13 @@ class VenderProduto{
         $this->quantidadeVendida = $quantidadeVendida;
     }
 
-    public function performAction(){
+    public function performAction():void{
         $produto = $this->repositorio->get($this->idProduto);
         $produto->vender($this->quantidadeVendida);
         $this->repositorio->save($produto);
+        echo "performAction() \n\n";
+        echo "Produto Vendido: ".$produto->nome()." | Quantidade em Estoque (APÓS A VENDA): ".$produto->quantidadeEmEstoque()." | Quantidade Vendida: ".$this->quantidadeVendida;
+
     }
 
 }
