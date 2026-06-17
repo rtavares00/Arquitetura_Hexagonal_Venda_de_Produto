@@ -34,4 +34,13 @@ Class Produto{
     public function id(): int{
         return $this->id;
     }
+
+    public function nome(): string{
+        return $this->nome;
+    }
+
+    public function quantidadeEmEstoque(): int
+    {
+        return $this->quantidadeEmEstoque;
+    }
 } 
